@@ -1,0 +1,30 @@
+{
+  "name": "first-reactjsapp",
+  "version": "1.0.0",
+  "description": "A React application for displaying movies and series.",
+  "main": "src/app/page.js",
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "keywords": [
+    "react",
+    "movies",
+    "series"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
+    "react-scripts": "4.0.3"
+  },
+  "devDependencies": {},
+  "homepage": "http://yourhomepage.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/day1oflearningcode/first-reactjsapp.git"
+  }
+}
